@@ -1,0 +1,36 @@
+EXPLICACION: El float te da la capacidad de determinar cual de los divs se posiciona con respecto al div contenedor por lo tanto si ponemos al menú float:right, se posiciona la derecha del contenido
+#contenedor {
+    width: 800px;       
+    margin: 0 auto;      
+    border: 1px solid #000;
+    padding: 10px;
+  }
+  
+  #cabecera {
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+
+#menu {
+    float: right;
+    width: 20%;
+    height: 200px;
+    border: 1px solid #ccc;
+  }
+  #contenido {
+    float: left;
+    width: 75%;
+    height: 200px;
+    border: 1px solid #ccc;
+  }
+  
+  #pie {
+    clear: both;        
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+  }
